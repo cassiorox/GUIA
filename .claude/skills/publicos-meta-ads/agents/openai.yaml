@@ -1,0 +1,4 @@
+interface:
+  display_name: "Públicos Meta Ads"
+  short_description: "Crie públicos de Instagram, Facebook e vídeo"
+  default_prompt: "Use $publicos-meta-ads para simular a criação de públicos de engajamento do Instagram nos últimos 30 e 90 dias."

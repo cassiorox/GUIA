@@ -1,0 +1,621 @@
+{
+ "versao": "2026-12-29 17:58 UTC",
+ "atual": [
+  ".claude/skills/atualizar-kit/SKILL.md",
+  ".claude/skills/eli5/FONTE.md",
+  ".claude/skills/eli5/README.md",
+  ".claude/skills/eli5/SKILL.md",
+  ".claude/skills/estudo-mercado/SKILL.md",
+  ".claude/skills/estudo-persona/SKILL.md",
+  ".claude/skills/google-ads/.gitignore",
+  ".claude/skills/google-ads/README.md",
+  ".claude/skills/google-ads/SKILL.md",
+  ".claude/skills/google-ads/aprendizados.md",
+  ".claude/skills/google-ads/mcp/criar-adc.py",
+  ".claude/skills/google-ads/mcp/servidor.sh",
+  ".claude/skills/google-ads/references/api-reference.md",
+  ".claude/skills/google-ads/references/google-docs/INDEX.md",
+  ".claude/skills/google-ads/references/google-docs/ad-groups-create.md",
+  ".claude/skills/google-ads/references/google-docs/assets-overview.md",
+  ".claude/skills/google-ads/references/google-docs/best-practices-overview.md",
+  ".claude/skills/google-ads/references/google-docs/bidding-strategy-types.md",
+  ".claude/skills/google-ads/references/google-docs/campaign-budgets.md",
+  ".claude/skills/google-ads/references/google-docs/campaigns-create.md",
+  ".claude/skills/google-ads/references/google-docs/concepts-overview.md",
+  ".claude/skills/google-ads/references/google-docs/conversions-overview.md",
+  ".claude/skills/google-ads/references/google-docs/date-ranges.md",
+  ".claude/skills/google-ads/references/google-docs/gaql-cookbook.md",
+  ".claude/skills/google-ads/references/google-docs/gaql-grammar.md",
+  ".claude/skills/google-ads/references/google-docs/gaql-overview.md",
+  ".claude/skills/google-ads/references/google-docs/gaql-structure.md",
+  ".claude/skills/google-ads/references/google-docs/keyword-ideas.md",
+  ".claude/skills/google-ads/references/google-docs/keyword-planning-overview.md",
+  ".claude/skills/google-ads/references/google-docs/performance-max-overview.md",
+  ".claude/skills/google-ads/references/google-docs/release-notes.md",
+  ".claude/skills/google-ads/references/google-docs/responsive-search-ads.md",
+  ".claude/skills/google-ads/references/google-docs/start-introduction.md",
+  ".claude/skills/google-ads/references/google-docs/sunset-dates.md",
+  ".claude/skills/google-ads/references/mcp-server.md",
+  ".claude/skills/google-ads/requirements.txt",
+  ".claude/skills/google-ads/scripts/create.py",
+  ".claude/skills/google-ads/scripts/delete.py",
+  ".claude/skills/google-ads/scripts/insights.py",
+  ".claude/skills/google-ads/scripts/keyword_planner.py",
+  ".claude/skills/google-ads/scripts/lib/__init__.py",
+  ".claude/skills/google-ads/scripts/lib/changes.py",
+  ".claude/skills/google-ads/scripts/read.py",
+  ".claude/skills/google-ads/scripts/setup.py",
+  ".claude/skills/google-ads/scripts/update.py",
+  ".claude/skills/google-ads/tests/test_safety.py",
+  ".claude/skills/google-ads/tests/test_v26.py",
+  ".claude/skills/meta-ads/.gitignore",
+  ".claude/skills/meta-ads/README.md",
+  ".claude/skills/meta-ads/SKILL.md",
+  ".claude/skills/meta-ads/aprendizados.md",
+  ".claude/skills/meta-ads/references/api-reference.md",
+  ".claude/skills/meta-ads/references/meta-docs/INDEX.md",
+  ".claude/skills/meta-ads/references/meta-docs/ad-creative-link-data.md",
+  ".claude/skills/meta-ads/references/meta-docs/ad-creative.md",
+  ".claude/skills/meta-ads/references/meta-docs/ad-image.md",
+  ".claude/skills/meta-ads/references/meta-docs/ad-videos.md",
+  ".claude/skills/meta-ads/references/meta-docs/ad.md",
+  ".claude/skills/meta-ads/references/meta-docs/ads-whatsapp-status.md",
+  ".claude/skills/meta-ads/references/meta-docs/adset.md",
+  ".claude/skills/meta-ads/references/meta-docs/advantage-plus-sales.md",
+  ".claude/skills/meta-ads/references/meta-docs/bidding.md",
+  ".claude/skills/meta-ads/references/meta-docs/campaign-structure.md",
+  ".claude/skills/meta-ads/references/meta-docs/campaign.md",
+  ".claude/skills/meta-ads/references/meta-docs/carousel-ads.md",
+  ".claude/skills/meta-ads/references/meta-docs/changelog-v26.md",
+  ".claude/skills/meta-ads/references/meta-docs/changelog-v27.md",
+  ".claude/skills/meta-ads/references/meta-docs/conversions-api.md",
+  ".claude/skills/meta-ads/references/meta-docs/custom-audience.md",
+  ".claude/skills/meta-ads/references/meta-docs/get-started.md",
+  ".claude/skills/meta-ads/references/meta-docs/insights-api.md",
+  ".claude/skills/meta-ads/references/meta-docs/insights-breakdowns.md",
+  ".claude/skills/meta-ads/references/meta-docs/insights-reference.md",
+  ".claude/skills/meta-ads/references/meta-docs/lead-ads.md",
+  ".claude/skills/meta-ads/references/meta-docs/lookalike-audiences.md",
+  ".claude/skills/meta-ads/references/meta-docs/object-story-spec.md",
+  ".claude/skills/meta-ads/references/meta-docs/outcome-driven-ads.md",
+  ".claude/skills/meta-ads/references/meta-docs/placement-asset-customization.md",
+  ".claude/skills/meta-ads/references/meta-docs/targeting-avancado.md",
+  ".claude/skills/meta-ads/references/meta-docs/targeting-basico.md",
+  ".claude/skills/meta-ads/references/meta-docs/targeting-search.md",
+  ".claude/skills/meta-ads/references/padroes-campanha.md",
+  ".claude/skills/meta-ads/references/setup-meta-app.md",
+  ".claude/skills/meta-ads/scripts/advanced.py",
+  ".claude/skills/meta-ads/scripts/create.py",
+  ".claude/skills/meta-ads/scripts/dataset.py",
+  ".claude/skills/meta-ads/scripts/delete.py",
+  ".claude/skills/meta-ads/scripts/insights.py",
+  ".claude/skills/meta-ads/scripts/lib/__init__.py",
+  ".claude/skills/meta-ads/scripts/lib/pagination.py",
+  ".claude/skills/meta-ads/scripts/lib/writes.py",
+  ".claude/skills/meta-ads/scripts/read.py",
+  ".claude/skills/meta-ads/scripts/setup.py",
+  ".claude/skills/meta-ads/scripts/targeting.py",
+  ".claude/skills/meta-ads/scripts/update.py",
+  ".claude/skills/meta-ads/tests/test_campaigns.py",
+  ".claude/skills/meta-ads/tests/test_v27.py",
+  ".claude/skills/meta-ads/tests/test_write_safety.py",
+  ".claude/skills/onboarding/SKILL.md",
+  ".claude/skills/proposta-comercial/SKILL.md",
+  ".claude/skills/publicos-meta-ads/SKILL.md",
+  ".claude/skills/publicos-meta-ads/agents/openai.yaml",
+  ".claude/skills/publicos-meta-ads/scripts/fontes.py",
+  ".claude/skills/publicos-meta-ads/scripts/graph.py",
+  ".claude/skills/publicos-meta-ads/scripts/publicos.py",
+  ".claude/skills/publicos-meta-ads/tests/test_publicos.py",
+  ".claude/skills/setup/SKILL.md",
+  ".env.example",
+  ".gitignore",
+  ".kit/atualizar.py",
+  ".kit/config.json",
+  ".kit/configurar_skills.py",
+  ".kit/contas.py",
+  ".kit/gerar_manifesto.py",
+  ".kit/guia_config.py",
+  ".kit/tests/test_atualizar.py",
+  ".kit/tests/test_config.py",
+  ".kit/tests/test_contas.py",
+  "AGENTS.md",
+  "CLAUDE.md",
+  "CREDITOS.md",
+  "NOVIDADES.md",
+  "README.md",
+  "SEGURANCA.md",
+  "_contexto/empresa.md",
+  "_contexto/estrategia.md",
+  "_contexto/preferencias.md",
+  "clientes/README.md",
+  "clientes/_template/contexto.md",
+  "contas.example.md",
+  "dados/README.md",
+  "marca/design-guide.md",
+  "templates/ferramentas/catalogo.md",
+  "templates/marca/exemplos/design-guide-agencia.md",
+  "templates/marca/exemplos/design-guide-eugencia.md",
+  "templates/perfis/agents-md-agencia.md",
+  "templates/perfis/agents-md-eugencia.md"
+ ],
+ "arquivos": {
+  ".claude/skills/atualizar-kit/SKILL.md": [
+   "91624a6d47e1a6e0a81235a22348e4ca55a6efda",
+   "b62c7317551e783c8d8fdb8661f6caab584446d9"
+  ],
+  ".claude/skills/eli5/FONTE.md": [
+   "ea2e2492423ef23d04a78839d34dbdb31015139d"
+  ],
+  ".claude/skills/eli5/README.md": [
+   "b0dbc035cda6de4cc86c9758a7956b7da7140a1e"
+  ],
+  ".claude/skills/eli5/SKILL.md": [
+   "ff6b33c9b3277c493e03e47fad327c6ad318e1d5"
+  ],
+  ".claude/skills/estudo-mercado/SKILL.md": [
+   "262dc4dac24abef42d7618405c90dea7adbf8051",
+   "424c2f2fab10c90d6244ea0a63b85ce4d4c30fe5"
+  ],
+  ".claude/skills/estudo-persona/SKILL.md": [
+   "2240f6c5eff66dbc61be42928be72d7cd86677b1",
+   "8a34388c4047d60beb6f715e6bf1acac7c7e47b6"
+  ],
+  ".claude/skills/google-ads/.gitignore": [
+   "1d500f089a3886bfec082347ac8af29200aacdf0"
+  ],
+  ".claude/skills/google-ads/README.md": [
+   "18d3e85f6798db929809a83adb8326aab289d020",
+   "5af69ac7df55737cb3195abc553568d1feeedff5"
+  ],
+  ".claude/skills/google-ads/SKILL.md": [
+   "2b5b570c0cb053267ade084279569b3abfe20cd2",
+   "78af02618271531aa2537c0adf8808c7640b524a",
+   "d5c761785d46459afb8faee0b3d5b4aa5694c5d2",
+   "d63a888ca1c1f8de9f4cab41a2eefd7c193083df"
+  ],
+  ".claude/skills/google-ads/aprendizados.md": [
+   "09dbd4ad7bd6c4f0760b2ecdc82dc9dd748866a0"
+  ],
+  ".claude/skills/google-ads/mcp/criar-adc.py": [
+   "881f5fdf060d9577f8fc9056374f574245bd97ad",
+   "d4b123ac4826e3f229d67c26b3d70b3ce11a8b1e"
+  ],
+  ".claude/skills/google-ads/mcp/servidor.sh": [
+   "0742f7be316a79448ff4ed8073dcb50eec33327c",
+   "202a1edcf8a4c597bfaf596b3f03af1865ebeb37"
+  ],
+  ".claude/skills/google-ads/references/api-reference.md": [
+   "1611fbe62451944c398acc666144b46b65a52ca3"
+  ],
+  ".claude/skills/google-ads/references/google-docs/INDEX.md": [
+   "d2d3c79834ff77cba85ced3c55028300cd55ab79"
+  ],
+  ".claude/skills/google-ads/references/google-docs/ad-groups-create.md": [
+   "777efece3e67148486f61d00012feef641cdcfed"
+  ],
+  ".claude/skills/google-ads/references/google-docs/assets-overview.md": [
+   "5c33dcef81ab6efe583b97429faa11071d315a25"
+  ],
+  ".claude/skills/google-ads/references/google-docs/best-practices-overview.md": [
+   "9ce9c0d7000a2238c5911fca6e4359b71973be64"
+  ],
+  ".claude/skills/google-ads/references/google-docs/bidding-strategy-types.md": [
+   "fceaa055731890ccdd5b750d96ecc836c0ca2e49"
+  ],
+  ".claude/skills/google-ads/references/google-docs/campaign-budgets.md": [
+   "729cb0ebff3acacae1c320620e836e9a548593e6"
+  ],
+  ".claude/skills/google-ads/references/google-docs/campaigns-create.md": [
+   "7f12546febda90b4f467066a77a1ed61d954c9af"
+  ],
+  ".claude/skills/google-ads/references/google-docs/concepts-overview.md": [
+   "0c971bfa7c720415ae107bdf1849f7bd31bb7aef"
+  ],
+  ".claude/skills/google-ads/references/google-docs/conversions-overview.md": [
+   "04ea9d37f8645f7ad17b0d10b6cb530f52291642"
+  ],
+  ".claude/skills/google-ads/references/google-docs/date-ranges.md": [
+   "3139e4245ef4c1dd47734229648ba614789f58f6"
+  ],
+  ".claude/skills/google-ads/references/google-docs/gaql-cookbook.md": [
+   "148e9713634934b9aabcdc2f41f982d7ce22b66b"
+  ],
+  ".claude/skills/google-ads/references/google-docs/gaql-grammar.md": [
+   "5377f888354f3b0b5132828239a69ae4a3013a03"
+  ],
+  ".claude/skills/google-ads/references/google-docs/gaql-overview.md": [
+   "4fcf52dc273a29964b1068e94af7438d0988e326"
+  ],
+  ".claude/skills/google-ads/references/google-docs/gaql-structure.md": [
+   "86af44ad62aa48fbd5e2fe64afb0eb75fa6880e1"
+  ],
+  ".claude/skills/google-ads/references/google-docs/keyword-ideas.md": [
+   "aac22ddc11173fde5d26c0f1e1637dd84ef5ed10"
+  ],
+  ".claude/skills/google-ads/references/google-docs/keyword-planning-overview.md": [
+   "ddc4a7d6128ab42eef0952e1911cdd929b757e9b"
+  ],
+  ".claude/skills/google-ads/references/google-docs/performance-max-overview.md": [
+   "848d236935ad9408ed30bdbf1864d6c65b1f0b82"
+  ],
+  ".claude/skills/google-ads/references/google-docs/release-notes.md": [
+   "7f8e8ac39676113a330339eff7c3a6d26921332b"
+  ],
+  ".claude/skills/google-ads/references/google-docs/responsive-search-ads.md": [
+   "4d69a7b5a75238de3f8dcce2d269365d47e9616b"
+  ],
+  ".claude/skills/google-ads/references/google-docs/start-introduction.md": [
+   "b0c5550ef7d6f6e0cc534b5c64a8d55d03b95c97"
+  ],
+  ".claude/skills/google-ads/references/google-docs/sunset-dates.md": [
+   "cdb15917253b6474cb7617fae6f070dba9aa35b9"
+  ],
+  ".claude/skills/google-ads/references/mcp-server.md": [
+   "009c78208f3715eae03549e066102e5bbae72db1",
+   "1af457a82efad192e80218a40a85733c5232f2c0",
+   "725e17a4dbf45027d899810f0c06bac705affd52"
+  ],
+  ".claude/skills/google-ads/requirements.txt": [
+   "4236a601a68bb1d293a31d008373b874b1386d7e"
+  ],
+  ".claude/skills/google-ads/scripts/create.py": [
+   "0f56c54a0802a5bfdafff46aa7af9d7ced95e328",
+   "f22802a9ce716825b939cc3445771f160864aa7d"
+  ],
+  ".claude/skills/google-ads/scripts/delete.py": [
+   "715683128e289ead67c115027122252d57bf9402",
+   "f55673cc9bf554e07be1c442ad5a1d003f41dc23"
+  ],
+  ".claude/skills/google-ads/scripts/insights.py": [
+   "db00e8adbe7329e489131c47acfce7526c1b67ca"
+  ],
+  ".claude/skills/google-ads/scripts/keyword_planner.py": [
+   "798c811d97134fd682a82348829848b15f04d417"
+  ],
+  ".claude/skills/google-ads/scripts/lib/__init__.py": [
+   "026757ab375680fa20751d7fbf90fe6eca47e27b",
+   "a66f7b6f4ed3a70fd1b70e2549988e125fc7026a"
+  ],
+  ".claude/skills/google-ads/scripts/lib/changes.py": [
+   "8a3b855c18de64df9b5ff6576872db251fd002ce"
+  ],
+  ".claude/skills/google-ads/scripts/read.py": [
+   "124e83b53bf953f9fe9dfad14745d59c24755412",
+   "543f7f9edabc3cf5cf7e6733bc12a672bf12a40a"
+  ],
+  ".claude/skills/google-ads/scripts/setup.py": [
+   "307a6300996c2aea6cddf4a606f777c4cd76cc57",
+   "bee2baab95d8d49dc0e95e2d5b7bb21aee17bce1"
+  ],
+  ".claude/skills/google-ads/scripts/update.py": [
+   "33b18534cc3a7ed64237bbb6061c91a54076b986",
+   "6429ed291dc3068692ca544186c224e5120d441e"
+  ],
+  ".claude/skills/google-ads/tests/test_safety.py": [
+   "c37964acf0ae2ac78e2783e34319bbc4f5c82c3e"
+  ],
+  ".claude/skills/google-ads/tests/test_v26.py": [
+   "00ad5a1c01037f96674d02207cc5f0d24c61fcf0",
+   "c5e3c214fe42c1a5e2f1744b545747784aa62aaf",
+   "f2491ef8bea0382f8afd739a5f43baf8f4cd1ed0"
+  ],
+  ".claude/skills/meta-ads/.gitignore": [
+   "d2bfe9f72ea4f2dc21f69a66337381b545d3390a"
+  ],
+  ".claude/skills/meta-ads/README.md": [
+   "3ec04343475b8efe3da2d3e3252789cd5cd614c4",
+   "8b5a4c0d2f51731d99e73c936f2624ccc8154b06",
+   "8e2210a6d6dc8bc7ce8837dffc708101dbe75590"
+  ],
+  ".claude/skills/meta-ads/SKILL.md": [
+   "3125f5e6b8930e2a9fd9b030939590ca9357e672",
+   "58d876414a16c76c334bcf12782c16097b810ccf",
+   "8430ff56469994bb6d80e639de8a7caada32fee3",
+   "d44a04fb5fdf41c1be54242fdaeae1ca0e49adf0"
+  ],
+  ".claude/skills/meta-ads/aprendizados.md": [
+   "c77f8d6f27769f2d20be1eacf00ba6b1786a189f"
+  ],
+  ".claude/skills/meta-ads/references/api-reference.md": [
+   "7c6527941584ae03748908c08c55638d855eec37"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/INDEX.md": [
+   "589bec4df3b99b7b2362cce6eb6c3fe6b0a936ae"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/ad-creative-link-data.md": [
+   "dddf6ed1d82529b5ac44823798f9b0ce0df11cf4"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/ad-creative.md": [
+   "6f7a5474c7673c6b1e98c900dde0d1bb222e4afd"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/ad-image.md": [
+   "3eec6ee81ffb67c52d276e85a9edd4c8278a9c5d"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/ad-videos.md": [
+   "81209bd9490a1a8115c86d8f7eb307d95eebd879"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/ad.md": [
+   "a42e652ae1a442f2072f7109d9a379de68d321e9"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/ads-whatsapp-status.md": [
+   "f025f4d4fc4a78e06b75959706f62085a8faa952"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/adset.md": [
+   "dcf17414467b41d126443635170d40a40f5a28fd"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/advantage-plus-sales.md": [
+   "8a0b73f1b111250354f0377d2019dcd9af4cf6e0"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/bidding.md": [
+   "80a08ee8ccfdd1b0fe57064a491ff94f8ff48d7d"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/campaign-structure.md": [
+   "3ace3b72eaa0dba9aa4cd4a5d6c90f74bae8982f"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/campaign.md": [
+   "4f2d1dd1cf1ca9591d51abec7e07db9ba852d4d0"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/carousel-ads.md": [
+   "fd5913444de9ee1829949c22dfb07c3a34c284ec"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/changelog-v26.md": [
+   "89779669620d46897c1133bd1a2513c6c723ed38"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/changelog-v27.md": [
+   "2fd2203c2c3540b7e89b5552b118c2a50f71c45d"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/conversions-api.md": [
+   "420264bd8ec65411629fbc36c15e045357b28445"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/custom-audience.md": [
+   "1f5e24e6cb567bfc9ce89011be5763c4ad40c72c"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/get-started.md": [
+   "f8e7a545fbd367595374463bb0711cc95dfec09e"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/insights-api.md": [
+   "a9053f4feec9b3371fbec9d865da28e02fc67541"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/insights-breakdowns.md": [
+   "c6ca3bcc98191d69e7f0d8555ef1e78c328a6ec8"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/insights-reference.md": [
+   "c5f9c4a950fe48226d1549eb70a9e06e0e823c72"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/lead-ads.md": [
+   "8c6e0cd1d426705ce0bd93a7ba0963e304235d29"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/lookalike-audiences.md": [
+   "51bfeca055bea0daeaaeacc63d809b6f36b19e7d"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/object-story-spec.md": [
+   "edb870f79719879df8cee633cbbf9369d6696d0c"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/outcome-driven-ads.md": [
+   "fe0efeb75331beaf9bc5b607fc3fd9604157cc09"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/placement-asset-customization.md": [
+   "1dcf20296edd14b1cb50d45f77911b94b3c01a12"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/targeting-avancado.md": [
+   "d8a8cc2c465a8ac060278ea20845f0f01e7b2639"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/targeting-basico.md": [
+   "4d7cff6fdd704eff68114a9d9e1a718c5d672aaa"
+  ],
+  ".claude/skills/meta-ads/references/meta-docs/targeting-search.md": [
+   "eda5a9adcceae796e59ecf1f00310c512c95e576"
+  ],
+  ".claude/skills/meta-ads/references/padroes-campanha.md": [
+   "c17845b99d869005ce047f64febd26e683fee669"
+  ],
+  ".claude/skills/meta-ads/references/setup-meta-app.md": [
+   "2273331a5230358e321ee27a6722e094421f712b",
+   "a1488a2fd10ca227b012b4537dac81197d854efd",
+   "baca4251e4104121d67d39a70d3fb72b7cec3d3e"
+  ],
+  ".claude/skills/meta-ads/scripts/advanced.py": [
+   "5e5dfab58238b6683b1abd465397a11c0ff2c070",
+   "f3a2bfb678df0dd95915af42e262265b9c01b26e"
+  ],
+  ".claude/skills/meta-ads/scripts/create.py": [
+   "6e2888dc9077f814e3bd86437d4d98ea6c8d8fdc",
+   "e4388f1b23fca289fa8560964fcd09abc0700ea5"
+  ],
+  ".claude/skills/meta-ads/scripts/dataset.py": [
+   "427763ffca95bd1120c431312f6f79841717425e",
+   "ec9a3db0720068e2c8678eb45677993beee52f60"
+  ],
+  ".claude/skills/meta-ads/scripts/delete.py": [
+   "50299435be56d25b51b9b503fae105661b3df8df",
+   "6eb9a9fefdf11bd7cfae9d169b22b1d61358387f"
+  ],
+  ".claude/skills/meta-ads/scripts/insights.py": [
+   "49d48c41cdddeaa1c7f80bde4029b339c5a2deec"
+  ],
+  ".claude/skills/meta-ads/scripts/lib/__init__.py": [
+   "35648340c42dcf369fcb42f888c7ad0461affdea",
+   "510ae47a9bc9d0f11f761ef3812fd631609e0f7a"
+  ],
+  ".claude/skills/meta-ads/scripts/lib/pagination.py": [
+   "900c8359fca332d217244c8162a3e1c2d24fb28b",
+   "ac59d4d2aa969bc24c7da86d3309e220128e49f7"
+  ],
+  ".claude/skills/meta-ads/scripts/lib/writes.py": [
+   "55e54b3de5c48caa81896f116d47f35ea592729d"
+  ],
+  ".claude/skills/meta-ads/scripts/read.py": [
+   "6534374f7c315d2b7bc6b412f59859603d1944f1",
+   "97667499ab9092ae3433b6f482d4a7509eeaa0d5",
+   "c5a64270fa84909b9d1b55e794ada564da668d1a"
+  ],
+  ".claude/skills/meta-ads/scripts/setup.py": [
+   "afb7a202859a319b405d1bf90d9ba5324c61a91d",
+   "c4f5d71f6e7478f126a0c9e6d862cd27fe243041"
+  ],
+  ".claude/skills/meta-ads/scripts/targeting.py": [
+   "d5bba7e8595e0fc01b3261816725f6f45177da87"
+  ],
+  ".claude/skills/meta-ads/scripts/update.py": [
+   "2bd98312cefa2979117d86bc2e6a7c2870c28da5",
+   "f3fcd1e156022b75215e62e330cb8866c384e5f5"
+  ],
+  ".claude/skills/meta-ads/tests/test_campaigns.py": [
+   "437c8ab57df76e7a8084849ac1d8c3a98f09b57a",
+   "692abc21fdcce6306e23bbd5d1f3edb445baf0d4"
+  ],
+  ".claude/skills/meta-ads/tests/test_v27.py": [
+   "5e2405d78bc23b4e939c401004e549a7278f227c",
+   "7d30b610968d770f9eb0f8769662cf0afc550082",
+   "a7066e5167cb4f69b247a89ff02fd8687c354a93"
+  ],
+  ".claude/skills/meta-ads/tests/test_write_safety.py": [
+   "26b1e8b6378593d4ee4327324af12852130a6615"
+  ],
+  ".claude/skills/onboarding/SKILL.md": [
+   "6b302c33aa358a3864a4e1a6b4cad5e08aca009e",
+   "8deba6190dd06d8f56c3d302bee2eff25bd3b33e",
+   "931b6206909d8720ee77f953767dbb58e337295f"
+  ],
+  ".claude/skills/proposta-comercial/SKILL.md": [
+   "bdd1083c7b8447085fc5e3c6c92ee4ebd7a65129",
+   "dddc8bdbf91650b95a22fd5e6206ced91e33bf2b"
+  ],
+  ".claude/skills/publicos-meta-ads/SKILL.md": [
+   "089804464358742ee5eb78bd9fe435b6ace43d74",
+   "8b8ccec85b0b81354ea8e3be813e8df4318314d4"
+  ],
+  ".claude/skills/publicos-meta-ads/agents/openai.yaml": [
+   "e7242706b7402fba65617d002e536895e1b505f7"
+  ],
+  ".claude/skills/publicos-meta-ads/scripts/fontes.py": [
+   "02e2325ddb9aeca64fe7c612314658313bbfd675"
+  ],
+  ".claude/skills/publicos-meta-ads/scripts/graph.py": [
+   "a46f357b1d41ca63cc84c8b343b9fc4cc5009641"
+  ],
+  ".claude/skills/publicos-meta-ads/scripts/publicos.py": [
+   "65deba3301aec90064824ebc59a7692a9e3878cb",
+   "8872cc0e89cebf877ce538917ef6f052f38a6a04"
+  ],
+  ".claude/skills/publicos-meta-ads/tests/test_publicos.py": [
+   "010279b9a48ed4554d988f9451c80c4557467b68",
+   "1da86d06cf6d1ff2ab5b64271907ff6504dc94c6"
+  ],
+  ".claude/skills/setup/SKILL.md": [
+   "9b6aefa78b607bb51ae60958871579a19e931cbf",
+   "acd86545f4ffd5e7deee7614deaa443ad13ccf38",
+   "cce37929f13b0322c40ed9efc023e2dc44b0f838"
+  ],
+  ".env.example": [
+   "d83f9e4d0aa34b966dfc4ca0994d9906c78f4219",
+   "fbc8dad76727a764b44ffef5e6aa962538705afe"
+  ],
+  ".gitignore": [
+   "a4f28bd2708fead0e9ca528f218077b1f95abc35",
+   "d79921a90e359b7a3526226919aaca5e9f5a33dc"
+  ],
+  ".kit/atualizar.py": [
+   "75bf3a751012c49d377dfedfdd7e62a85f83e780",
+   "e1efce5ceb84d78ba6cf7571bce42213e318ad03"
+  ],
+  ".kit/config.json": [
+   "457e3b6cc9b88f2bfa3f55a5d757fc5dc8da73ca",
+   "d4f79eec1d69857ffa06ef101b4736dfd73e7003"
+  ],
+  ".kit/configurar_skills.py": [
+   "42b9893c9e0c5eae56280945b9d17f9ad359e898"
+  ],
+  ".kit/contas.py": [
+   "4e8187bc8c12ef433cb101572f4284973535b5dc"
+  ],
+  ".kit/gerar_manifesto.py": [
+   "1323b5e6ea4233f7e679b8ed84e68278166997bc"
+  ],
+  ".kit/guia_config.py": [
+   "24891101c200de219ec16c43af49e4bec71b24df",
+   "536504827ea334038b04c80d7cb46359b85eb1b6"
+  ],
+  ".kit/tests/test_atualizar.py": [
+   "93ce5b6467801245ad69f19788b01d5f84d4920a"
+  ],
+  ".kit/tests/test_config.py": [
+   "b5b52b51ae15040f065072909e7bd49f3209fd7f"
+  ],
+  ".kit/tests/test_contas.py": [
+   "523b7af824a0a2cb7565a5d60a2a28a959de9fb9"
+  ],
+  "AGENTS.md": [
+   "2c8ada16ba33ee7f49926f6b95b3264d0100bef0",
+   "3314ba868141eb22c2f61ee5fe37ee3a2de561e0",
+   "3679671cf70ac0afa755fa9d661a98d219b64394",
+   "ea77fb6b6532b9aefa0be6c57688eb4d1ac17a75",
+   "f12d6f9cc58bc54e8f18b305cfad4e1988da4266"
+  ],
+  "CLAUDE.md": [
+   "276536c8241569792c57c05c8549ddcfbccf4cf4"
+  ],
+  "CREDITOS.md": [
+   "649a499cea30d6596617967d9cbb6e5b6932c094"
+  ],
+  "NOVIDADES.md": [
+   "05f7b8678baf826be5d7a05f70a5ababbdfe310d",
+   "1036c7f80da23cae6609944bd529af5f47fd29f5",
+   "246a4c0bc22013b4a91a52559e8efcd613df2181",
+   "a4ceb3edfa9804e6c1170ace61b65d52ba0318af"
+  ],
+  "README.md": [
+   "22ba166bbf6eace7ce48195bbd2d138322fdeeac",
+   "84c0dfea673084bbb02118b46fef1078bddb01c1",
+   "8ea3a8521b1570d7583cf9288628ae30145b0413",
+   "de4630081f3c8eebd250376751ec2111fb2215d7"
+  ],
+  "SEGURANCA.md": [
+   "25bfb7eb89c220b5f0cd2acdefdb742cc6780091",
+   "7cc1425d8a77fce81920861a9aa9c26dbeba935b"
+  ],
+  "_contexto/empresa.md": [
+   "f3f47e8aee048d6fd720d0ba36106dbddba717e2"
+  ],
+  "_contexto/estrategia.md": [
+   "e1c5f215886382e6ac32bc4ce1f03612eba03d81"
+  ],
+  "_contexto/preferencias.md": [
+   "8bc53e014ae3cb8897bd71742b2526380ea534e4"
+  ],
+  "clientes/README.md": [
+   "5bd376a2037ae05cf5118a5213615dfb850a3f80"
+  ],
+  "clientes/_template/contexto.md": [
+   "6c3a72a1930d5f7caf2ceaf12275187378b20dc8"
+  ],
+  "contas.example.md": [
+   "269b7aaebe2611a6650e33bd672cb8de0f20245a",
+   "955e23f391f42a9a428607af9500c45fd2b89799"
+  ],
+  "dados/README.md": [
+   "8152bfd322d0da95c40b9c9ecc18d56131ea80a4"
+  ],
+  "marca/design-guide.md": [
+   "38d4faf3ac301c9ac954b0fb670d4e9acd19e6e2"
+  ],
+  "templates/ferramentas/catalogo.md": [
+   "10941c70e52c8ae5ddde76caf8e33d1e46202d0a",
+   "325d113fa22eb42eaf84bd4be916f3164e78ef72",
+   "7d72867a6cafa8c4e9c14e67c46a93f4d7db6d3b"
+  ],
+  "templates/marca/exemplos/design-guide-agencia.md": [
+   "d06c43841b9b724dad734aa0204f1bf8fb152a0f"
+  ],
+  "templates/marca/exemplos/design-guide-eugencia.md": [
+   "dc68987e0dd75693f3c81bd6d4f688e067acf411"
+  ],
+  "templates/perfis/agents-md-agencia.md": [
+   "51e7be59b732c31dd135dfb32fdd991f005f5d84"
+  ],
+  "templates/perfis/agents-md-eugencia.md": [
+   "d52eaeb17cbf156045b1fe93c7ab7a1b84b9d309"
+  ]
+ }
+}

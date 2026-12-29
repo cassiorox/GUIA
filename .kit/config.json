@@ -1,0 +1,26 @@
+{
+  "repositorio": "cassiorox/GUIA",
+  "branch": "main",
+  "protegidos": [
+    "_contexto/**",
+    "marca/**",
+    "clientes/**",
+    "dados/**",
+    "propostas/**",
+    "relatorios/**",
+    "historico.md",
+    "historico.md.*",
+    ".kit/protegidos-locais.txt",
+    ".env",
+    "*.env",
+    "contas.yaml",
+    "contas.md",
+    "adc.json",
+    "google-ads.yaml"
+  ],
+  "excecoes": [
+    "clientes/_template/**",
+    "clientes/README.md",
+    "dados/README.md"
+  ]
+}

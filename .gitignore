@@ -1,0 +1,48 @@
+.DS_Store
+.env
+*.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
+
+# Atalho por maquina pra .claude/skills (ver AGENTS.md)
+.agents/skills
+
+# Atualizador do kit: estado local de cada usuario
+.kit/backup/
+.kit/revisar/
+.kit/ultima-atualizacao.json
+.kit/base/
+
+# Cadastro local e arquivos privados de integrações
+/contas.md
+contas.yaml
+adc.json
+google-ads.yaml
+
+# Arquivos privados de trabalho. A lista não retira arquivos já rastreados pelo Git.
+/_contexto/
+/marca/
+/clientes/*
+!/clientes/README.md
+!/clientes/_template/
+/dados/*
+!/dados/README.md
+/propostas/
+/relatorios/
+/historico.md
+/historico.md.*
+/.claude/settings.local.json
+/.kit/protegidos-locais.txt
+.env.*
+!.env.example
+.env~
+contas.md.*
+*.bundle
